@@ -86,6 +86,17 @@ If installation fails, please report it in the [GitHub issues](https://github.co
 
 <img width="613" height="326" alt="notproton" src="https://github.com/user-attachments/assets/a4cad1c8-384f-484b-a20a-ecac35bfab92" />
 
+### Steam Game Recording
+
+**We recommend disabling Steam Game Recording when playing through Wine.**
+Open **Steam → Settings → Game Recording** and select **Off / Don't record**.
+Recording in the background can reduce FPS during gameplay.
+
+This recommendation applies both to games launched through WineForge's native
+Steam Play integration and to the Windows Steam client running inside Wine.
+See [Steam's Game Recording FAQ](https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590)
+for the recording settings and performance considerations.
+
 ## Build Notes
 
 This repository is the patched Wine source tree. It does not include a complete packaged runtime, bottle manager, or release installer.
@@ -296,7 +307,7 @@ Ubisoft Connect is supported for installation, sign-in, library, download, and g
 
 ## USync 6
 
-USync 6 is WineForge's opt-in userspace synchronization backend for macOS,
+[USync 6](https://github.com/Alien4042x/USync) is WineForge's opt-in userspace synchronization backend for macOS,
 succeeding WFUSync. It keeps supported synchronization state in shared memory
 and uses atomic operations for fast acquisition.
 
