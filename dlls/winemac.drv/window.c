@@ -2013,7 +2013,6 @@ bool macdrv_window_got_focus(HWND hwnd)
             NtUserPostMessage(hwnd, WM_PAINT, 0, 0);
             TRACE("redrew EA App window %p after focus return\n", hwnd);
         }
-        return;
     }
 
     return true;
@@ -2032,7 +2031,6 @@ void macdrv_window_lost_focus(HWND hwnd)
 
     TRACE("win %p style %08x fg %p\n", hwnd, style, foreground);
 
-    /* WineForge-Internal: launcher-compat/ea-app-focus-return-redraw-v1. */
     if (NtUserGetAncestor(hwnd, GA_ROOT) == hwnd && is_ea_desktop_process())
         InterlockedExchange(&ea_app_redraw_pending, TRUE);
 
